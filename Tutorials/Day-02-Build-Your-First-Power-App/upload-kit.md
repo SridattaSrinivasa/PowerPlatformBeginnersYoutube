@@ -58,7 +58,7 @@ FlowPilot (youtube.com/@powerflowpilot) teaches Power Platform for beginners: Po
 power apps, powerapps, power apps tutorial, power apps tutorial for beginners, power apps for beginners, microsoft power apps, first power app, create app in power apps, blank canvas app, canvas app, power apps studio, text label, make.powerapps.com, power platform, power platform for beginners, low code, no code, flowpilot
 
 ## Before you publish
-- [ ] Paste the Day 1 video link and the playlist link above.
+- [ ] Paste the Day 1 video link above.
 - [ ] Thumbnail uploaded, video added to the playlist after Day 1.
 - [ ] When Day 3 is live, edit this description: replace "coming next in the series" with its link.
 - [ ] Pin a comment: "What would you like your first real app to do? Tell us below and we might build it later in the series."
