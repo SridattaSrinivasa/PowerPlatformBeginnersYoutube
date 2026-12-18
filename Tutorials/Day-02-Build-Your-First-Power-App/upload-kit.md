@@ -48,7 +48,6 @@ This is Day 2 of our free Power Apps for Beginners course on FlowPilot.
 📺 Power Apps for Beginners course
 - Previous video (Day 1): How to Open the Power Apps Portal: PASTE DAY 1 LINK
 - Next video (Day 3): A Tour of Power Apps Studio: coming next in the series
-- Full course playlist: PASTE PLAYLIST LINK
 
 FlowPilot (youtube.com/@powerflowpilot) teaches Power Platform for beginners: Power Apps, Power Automate, Copilot Studio and Power BI, explained simply.
 

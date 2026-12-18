@@ -43,7 +43,6 @@ This is Day 1 of our free Power Apps for Beginners course on FlowPilot.
 
 📺 Power Apps for Beginners course
 - Next video (Day 2): Build Your First Power App: PASTE DAY 2 LINK
-- Full course playlist: PASTE PLAYLIST LINK
 
 FlowPilot (youtube.com/@powerflowpilot) teaches Power Platform for beginners: Power Apps, Power Automate, Copilot Studio and Power BI, explained simply.
 
