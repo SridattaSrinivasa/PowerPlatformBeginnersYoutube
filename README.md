@@ -1,12 +1,33 @@
 # FlowPilot: Power Platform for Beginners
 
-Archive of finished, approved videos for the [FlowPilot YouTube channel](https://youtube.com/@powerflowpilot).
-Only videos Sridatta has approved are added here.
+This repository is the home for every finished video on the [FlowPilot YouTube channel](https://youtube.com/@powerflowpilot).
 
-## Layout
+## What we are trying to achieve
 
-- `Shorts/Short-NN-<title>/`: finished YouTube Shorts (video, upload kit with description and hashtags)
-- `Tutorials/Day-NN-<title>/`: finished screen-recorded tutorials (video, thumbnail, upload kit with titles, description, chapters and hashtags)
+Microsoft Power Platform lets anyone build apps, automate everyday work, create AI agents and turn data into reports, without being a professional developer. But most tutorials assume you already know the basics.
+
+FlowPilot teaches Power Platform to complete beginners: people with no technical background who want to learn step by step. Our goals:
+
+- **Start from zero.** One small idea per video, explained in plain English, at a pace you can follow along with.
+- **Build real skills.** A daily series that grows into a real working app, so each video builds on the last.
+- **Cover the whole platform.** Power Apps first, then Power Automate, Copilot Studio and Power BI, plus Excel basics.
+- **Make it easy to learn on the go.** Short concept videos (YouTube Shorts) that explain one idea in under a minute with an everyday example.
+- **Keep quality high.** Every video is narrated, edited and checked before it is published.
+
+## What you will find here
+
+This archive keeps track of what has been finished and published, so nothing gets lost and every video has its upload details in one place.
+
+- `Tutorials/Day-NN-<title>/`: long, step-by-step screen-recorded tutorials from the daily series.
+- `Shorts/Short-NN-<title>/`: vertical concept Shorts (animated explainers, under 60 seconds).
+
+Each video folder contains:
+
+- the final video (`.mp4`)
+- `thumbnail.png` (tutorials)
+- `upload-kit.md`: titles, YouTube description, chapters, hashtags and tags, ready to copy into YouTube
+
+Only videos that have been approved as final are added here. New videos are added as soon as they are approved.
 
 ## Tutorials
 
@@ -19,4 +40,10 @@ Only videos Sridatta has approved are added here.
 
 | No. | Title | Length | Folder |
 |-----|-------|--------|--------|
-| | None yet | | |
+| | Coming soon | | |
+
+## Coming up
+
+The Power Apps series continues with a tour of Power Apps Studio, text labels and text boxes, buttons and formulas, screens, variables and more, before moving on to data, a full Team Requests app, and then Power Automate.
+
+Follow along on YouTube: [youtube.com/@powerflowpilot](https://youtube.com/@powerflowpilot)
