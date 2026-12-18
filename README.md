@@ -9,7 +9,7 @@ Microsoft Power Platform lets anyone build apps, automate everyday work, create 
 FlowPilot teaches Power Platform to complete beginners: people with no technical background who want to learn step by step. Our goals:
 
 - **Start from zero.** One small idea per video, explained in plain English, at a pace you can follow along with.
-- **Build real skills.** A daily series that grows into a real working app, so each video builds on the last.
+- **Build real skills.** A step-by-step series that grows into a real working app, so each video builds on the last.
 - **Cover the whole platform.** Power Apps first, then Power Automate, Copilot Studio and Power BI, plus Excel basics.
 - **Make it easy to learn on the go.** Short concept videos (YouTube Shorts) that explain one idea in under a minute with an everyday example.
 - **Keep quality high.** Every video is narrated, edited and checked before it is published.
@@ -18,16 +18,23 @@ FlowPilot teaches Power Platform to complete beginners: people with no technical
 
 This archive keeps track of what has been finished and published, so nothing gets lost and every video has its upload details in one place.
 
-- `Tutorials/Day-NN-<title>/`: long, step-by-step screen-recorded tutorials from the daily series.
+- `Tutorials/Day-NN-<title>/`: long, step-by-step screen-recorded tutorials from the Power Apps series.
+- `Trailer/`: the channel welcome video (trailer) shown to new visitors.
 - `Shorts/Short-NN-<title>/`: vertical concept Shorts (animated explainers, under 60 seconds).
 
 Each video folder contains:
 
 - the final video (`.mp4`)
-- `thumbnail.png` (tutorials)
+- `thumbnail.png` (tutorials and trailer)
 - `upload-kit.md`: titles, YouTube description, chapters, hashtags and tags, ready to copy into YouTube
 
 Only videos that have been approved as final are added here. New videos are added as soon as they are approved.
+
+## Channel trailer
+
+| Title | Length | Folder |
+|-------|--------|--------|
+| Welcome to FlowPilot | 1:10 | [Trailer/Channel-Welcome-Video](Trailer/Channel-Welcome-Video) |
 
 ## Tutorials
 
