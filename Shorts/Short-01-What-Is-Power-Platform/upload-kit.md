@@ -25,8 +25,6 @@ What is Microsoft Power Platform? It's a family of low-code tools that lets anyo
 - Power Platform documentation (Microsoft Learn): https://learn.microsoft.com/power-platform/
 - Free beginner course, Introduction to Microsoft Power Platform (PL-900): https://learn.microsoft.com/training/courses/pl-900t00
 
-📺 Want the step-by-step version? Watch our Power Apps for Beginners course on FlowPilot: {paste playlist link}
-
 FlowPilot (youtube.com/@powerflowpilot) teaches Power Platform for beginners, explained simply.
 
 #Shorts #PowerPlatform #LearnPowerPlatform #LearnOnYouTube #TechEducation #PowerApps #PowerAutomate #PowerBI #CopilotStudio #LowCode
