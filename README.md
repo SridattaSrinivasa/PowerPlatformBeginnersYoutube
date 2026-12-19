@@ -48,6 +48,7 @@ Only videos that have been approved as final are added here. New videos are adde
 | No. | Title | Length | Folder |
 |-----|-------|--------|--------|
 | 01 | What is Power Platform? | 0:55 | [Shorts/Short-01-What-Is-Power-Platform](Shorts/Short-01-What-Is-Power-Platform) |
+| 02 | Excel XLOOKUP Explained | 0:54 | [Shorts/Short-02-Excel-XLOOKUP](Shorts/Short-02-Excel-XLOOKUP) |
 
 ## Coming up
 
