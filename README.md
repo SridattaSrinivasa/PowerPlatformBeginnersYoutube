@@ -49,6 +49,7 @@ Only videos that have been approved as final are added here. New videos are adde
 |-----|-------|--------|--------|
 | 01 | What is Power Platform? | 0:55 | [Shorts/Short-01-What-Is-Power-Platform](Shorts/Short-01-What-Is-Power-Platform) |
 | 02 | Excel XLOOKUP Explained | 0:54 | [Shorts/Short-02-Excel-XLOOKUP](Shorts/Short-02-Excel-XLOOKUP) |
+| 03 | Canvas vs Model-Driven Apps | 0:58 | [Shorts/Short-03-Canvas-Vs-Model-Driven-Apps](Shorts/Short-03-Canvas-Vs-Model-Driven-Apps) |
 
 ## Coming up
 
