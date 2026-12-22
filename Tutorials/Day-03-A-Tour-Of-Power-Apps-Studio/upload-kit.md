@@ -54,7 +54,7 @@ This video is part of our free Power Apps for Beginners course on FlowPilot.
 - Need an account? Try Power Apps free for 30 days (work or school account): https://learn.microsoft.com/power-apps/maker/signup-for-powerapps
 
 📺 Power Apps for Beginners course
-- Previous video: Build Your First Power App: PASTE DAY 2 LINK
+- Previous video: Build Your First Power App: https://youtu.be/Od0F29Zza3c
 - Next video: Text Labels and Text Boxes: coming next in the series
 
 FlowPilot (youtube.com/@powerflowpilot) teaches Power Platform for beginners: Power Apps, Power Automate, Copilot Studio and Power BI, explained simply.
