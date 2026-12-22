@@ -1,19 +1,19 @@
 # YouTube upload kit: Day 2 "Build Your First Power App" (FlowPilot)
 
-Files: `build-your-first-power-app-day02.mp4` (final v2, 4:57, 1920x1080, narrated) and `thumbnail.png` (1280x720).
+Files: `build-your-first-power-app-day02-v4.mp4` (4:57, 1920x1080, narrated) and `thumbnail-day02.png` (1280x720).
 Playlist: Power Apps for Beginners (Full Course). Category: Education. Audience: not made for kids.
-Format: follows `../upload-kit-template.md`. Chapter times checked against `scripts/timing-day02.json` (v2).
+Format: follows `../upload-kit-template.md`. Chapter times checked against `scripts/timing-day02.json` (v4).
 
 ## Title (pick one, recommended first)
-1. Build Your First Power App (Blank Canvas App) | Power Apps Tutorial for Beginners (Day 2)
+1. Build Your First Power App (Blank Canvas App) | Power Apps Tutorial for Beginners
 2. How to Create a Canvas App in Power Apps, Step by Step | Power Apps for Beginners
-3. Your First Power App in 5 Minutes, No Coding | Power Apps for Beginners Day 2
+3. Your First Power App in 5 Minutes, No Coding | Power Apps for Beginners
 
 ## Description (copy everything between the lines)
 ------------------------------------------------------------
 Learn how to build your first app in Power Apps: we create a blank canvas app, add text to the screen, save it, play it, and find it again. Perfect if you've never used Power Apps before: no coding, one small step at a time.
 
-This is Day 2 of our free Power Apps for Beginners course on FlowPilot.
+This video is part of our free Power Apps for Beginners course on FlowPilot.
 
 🧭 What we do in this video
 1. Go to make.powerapps.com and select Create, then Create from blank
@@ -30,10 +30,10 @@ This is Day 2 of our free Power Apps for Beginners course on FlowPilot.
 0:44 Choose the app size: Responsive, Tablet or Phone
 1:04 Power Apps Studio opens
 1:17 Canvas, tree view, properties pane and formula bar
-1:52 Add a text label and change its text and size
-2:57 Save the app and give it a name
+1:53 Add a text label and change its text and size
+2:58 Save the app and give it a name
 3:29 Play (preview) the app
-3:53 Leave Studio and find the app in the Apps list
+3:54 Leave Studio and find the app in the Apps list
 
 💡 Good to know
 - A brand new app can take a minute or two to show up in the Apps list. If it isn't there yet, refresh the page.
@@ -46,8 +46,8 @@ This is Day 2 of our free Power Apps for Beginners course on FlowPilot.
 - Need an account? Try Power Apps free for 30 days (work or school account): https://learn.microsoft.com/power-apps/maker/signup-for-powerapps
 
 📺 Power Apps for Beginners course
-- Previous video (Day 1): How to Open the Power Apps Portal: PASTE DAY 1 LINK
-- Next video (Day 3): A Tour of Power Apps Studio: coming next in the series
+- Previous video: How to Open the Power Apps Portal: https://youtu.be/c2DcZtyh4VU
+- Next video: A Tour of Power Apps Studio: https://youtu.be/a3T9qVMTRQQ
 
 FlowPilot (youtube.com/@powerflowpilot) teaches Power Platform for beginners: Power Apps, Power Automate, Copilot Studio and Power BI, explained simply.
 
@@ -98,3 +98,4 @@ power apps, powerapps, power apps tutorial, power apps tutorial for beginners, p
 - v2: faster pace (shorter holds, cursor travel at 1.5x, voice speed 1.08), highlight boxes re-measured and timed to the words in the narration (each click waits until its button is named), "previous / next video" wording, and the app name is presented as an example.
 
 Tip: when uploading, check YouTube's current guidance on disclosing AI-generated (synthetic) voices.
+- v4 (Dec 21): the environment ID in the browser address bar is blurred everywhere (make.powerapps.com stays readable). No day numbers on screen.
