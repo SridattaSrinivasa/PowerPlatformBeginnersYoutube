@@ -54,7 +54,7 @@ Only videos that have been approved as final are added here. New videos are adde
 | 03 | Canvas vs Model-Driven Apps | 0:58 | [Shorts/Short-03-Canvas-Vs-Model-Driven-Apps](Shorts/Short-03-Canvas-Vs-Model-Driven-Apps) |
 | 04 | Excel Absolute vs Relative References | 0:59 | [Shorts/Short-04-Excel-Absolute-Vs-Relative-References](Shorts/Short-04-Excel-Absolute-Vs-Relative-References) |
 | 05 | What is a Connector? | 0:58 | [Shorts/Short-05-What-Is-A-Connector](Shorts/Short-05-What-Is-A-Connector) |
-| 06 | Why XLOOKUP Beats VLOOKUP | 0:54 | [Shorts/Short-06-XLOOKUP-Vs-VLOOKUP](Shorts/Short-06-XLOOKUP-Vs-VLOOKUP) |
+| 06 | Why XLOOKUP Beats VLOOKUP | 1:05 | [Shorts/Short-06-XLOOKUP-Vs-VLOOKUP](Shorts/Short-06-XLOOKUP-Vs-VLOOKUP) |
 
 ## Coming up
 
