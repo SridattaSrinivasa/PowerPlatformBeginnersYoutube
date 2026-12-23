@@ -44,6 +44,7 @@ Only videos that have been approved as final are added here. New videos are adde
 | 02 | Build Your First Power App | 4:57 | [Tutorials/Day-02-Build-Your-First-Power-App](Tutorials/Day-02-Build-Your-First-Power-App) |
 | 03 | A Tour of Power Apps Studio | 6:14 | [Tutorials/Day-03-A-Tour-Of-Power-Apps-Studio](Tutorials/Day-03-A-Tour-Of-Power-Apps-Studio) |
 | 04 | Text Labels and Text Input | 5:05 | [Tutorials/Day-04-Text-Labels-And-Text-Input](Tutorials/Day-04-Text-Labels-And-Text-Input) |
+| 05 | Buttons and Your First Formula | 5:47 | [Tutorials/Day-05-Buttons-And-Your-First-Formula](Tutorials/Day-05-Buttons-And-Your-First-Formula) |
 
 ## Shorts
 
@@ -59,6 +60,6 @@ Only videos that have been approved as final are added here. New videos are adde
 
 ## Coming up
 
-The Power Apps series continues with buttons and formulas, screens, variables and more, before moving on to data, a full Team Requests app, and then Power Automate.
+The Power Apps series continues with screens, variables and more, before moving on to data, a full Team Requests app, and then Power Automate.
 
 Follow along on YouTube: [youtube.com/@powerflowpilot](https://youtube.com/@powerflowpilot)
