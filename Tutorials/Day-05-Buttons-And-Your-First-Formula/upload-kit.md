@@ -1,6 +1,6 @@
 # YouTube upload kit: Day 5 "Buttons and Your First Formula" (FlowPilot)
 
-Status: final, approved Dec 23, 2026 (5:47).
+Status: final, approved Dec 23, 2026 (5:47). On YouTube: https://youtu.be/zN6cdcHXOEI.
 Files: `power-apps-buttons-first-formula-day05.mp4` and `thumbnail.png`.
 Playlist: Power Apps for Beginners (Full Course). Category: Education. Audience: not made for kids.
 
@@ -50,7 +50,7 @@ This video is part of our free Power Apps for Beginners course on FlowPilot.
 - Need an account? Try Power Apps free for 30 days (work or school account): https://learn.microsoft.com/power-apps/maker/signup-for-powerapps
 
 📺 Power Apps for Beginners course
-- Previous video: Text Labels and Text Inputs: PASTE DAY 4 LINK
+- Previous video: Text Labels and Text Inputs: https://youtu.be/bzbm1jhDCUQ
 - Next video: Screens and Moving Between Them: coming next in the series
 
 FlowPilot (youtube.com/@powerflowpilot) teaches Power Platform for beginners: Power Apps, Power Automate, Copilot Studio and Power BI, explained simply.
@@ -65,5 +65,5 @@ power apps, powerapps, power apps tutorial, power apps tutorial for beginners, p
 - [x] Chapter times filled in from the final edit and checked (each at least 10 s apart).
 - [x] Step list matches the final video.
 - [x] The recording uses txtName.Text, as in the step list.
-- [ ] Paste the Day 4 link.
+- [x] Paste the Day 4 link.
 - [ ] Pin a comment: "What message would you make your first button show? Share your formula in the comments."
