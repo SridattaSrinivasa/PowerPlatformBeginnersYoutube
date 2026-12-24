@@ -58,6 +58,7 @@ Only videos that have been approved as final are added here. New videos are adde
 | 06 | Why XLOOKUP Beats VLOOKUP | 1:05 | [Shorts/Short-06-XLOOKUP-Vs-VLOOKUP](Shorts/Short-06-XLOOKUP-Vs-VLOOKUP) |
 | 07 | What is Dataverse? | 1:00 | [Shorts/Short-07-What-Is-Dataverse](Shorts/Short-07-What-Is-Dataverse) |
 | 08 | Excel IF, then IFS | 0:54 | [Shorts/Short-08-Excel-IF-Then-IFS](Shorts/Short-08-Excel-IF-Then-IFS) |
+| 09 | Where Should My App's Data Go? | 0:59 | [Shorts/Short-09-Where-Should-My-Apps-Data-Go](Shorts/Short-09-Where-Should-My-Apps-Data-Go) |
 
 ## Coming up
 
