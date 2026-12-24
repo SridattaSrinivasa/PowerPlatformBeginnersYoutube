@@ -57,6 +57,7 @@ Only videos that have been approved as final are added here. New videos are adde
 | 05 | What is a Connector? | 0:58 | [Shorts/Short-05-What-Is-A-Connector](Shorts/Short-05-What-Is-A-Connector) |
 | 06 | Why XLOOKUP Beats VLOOKUP | 1:05 | [Shorts/Short-06-XLOOKUP-Vs-VLOOKUP](Shorts/Short-06-XLOOKUP-Vs-VLOOKUP) |
 | 07 | What is Dataverse? | 1:00 | [Shorts/Short-07-What-Is-Dataverse](Shorts/Short-07-What-Is-Dataverse) |
+| 08 | Excel IF, then IFS | 0:54 | [Shorts/Short-08-Excel-IF-Then-IFS](Shorts/Short-08-Excel-IF-Then-IFS) |
 
 ## Coming up
 
