@@ -1,6 +1,6 @@
 # YouTube upload kit: Day 6 "Screens and Moving Between Them" (FlowPilot)
 
-Status: final, approved Dec 25, 2026 (6:39).
+Status: final, approved Dec 25, 2026 (6:39). On YouTube: https://youtu.be/Vp2BKMzgJNc.
 Files: `power-apps-screens-navigation-day06.mp4` and `thumbnail.png`.
 Playlist: Power Apps for Beginners (Full Course). Category: Education. Audience: not made for kids.
 
