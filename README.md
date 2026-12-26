@@ -62,6 +62,7 @@ Only videos that have been approved as final are added here. New videos are adde
 | 09 | Where Should My App's Data Go? | 0:59 | [Shorts/Short-09-Where-Should-My-Apps-Data-Go](Shorts/Short-09-Where-Should-My-Apps-Data-Go) |
 | 10 | Excel SUMIFS | 0:50 | [Shorts/Short-10-Excel-SUMIFS](Shorts/Short-10-Excel-SUMIFS) |
 | 11 | What is a Power Automate Flow? | 0:50 | [Shorts/Short-11-What-Is-A-Power-Automate-Flow](Shorts/Short-11-What-Is-A-Power-Automate-Flow) |
+| 12 | Excel Tables (Ctrl+T) | 0:48 | [Shorts/Short-12-Excel-Tables](Shorts/Short-12-Excel-Tables) |
 
 ## Coming up
 
