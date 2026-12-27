@@ -1,6 +1,6 @@
 # YouTube upload kit: Day 7 "Variables Made Simple" (FlowPilot)
 
-Status: approved on Dec 27, 2026. Length 6:09. Chapter times come from the final edit.
+Status: approved on Dec 27, 2026. Length 6:09. Chapter times come from the final edit. On YouTube: https://youtu.be/Gl6mX_xRAuo.
 Files: `power-apps-variables-day07.mp4` and `thumbnail.png`.
 Playlist: Power Apps for Beginners (Full Course). Category: Education. Audience: not made for kids.
 Format: follows `../upload-kit-template.md`.
