@@ -47,6 +47,7 @@ Only videos that have been approved as final are added here. New videos are adde
 | 05 | Buttons and Your First Formula | 5:47 | [Tutorials/Day-05-Buttons-And-Your-First-Formula](Tutorials/Day-05-Buttons-And-Your-First-Formula) |
 | 06 | Screens and Navigation | 6:39 | [Tutorials/Day-06-Screens-And-Navigation](Tutorials/Day-06-Screens-And-Navigation) |
 | 07 | Variables Made Simple | 6:09 | [Tutorials/Day-07-Variables-Made-Simple](Tutorials/Day-07-Variables-Made-Simple) |
+| 08 | If and Switch Made Simple | 6:33 | [Tutorials/Day-08-If-And-Switch-Made-Simple](Tutorials/Day-08-If-And-Switch-Made-Simple) |
 
 ## Shorts
 
@@ -68,6 +69,6 @@ Only videos that have been approved as final are added here. New videos are adde
 
 ## Coming up
 
-The Power Apps series continues with If and Switch and more, before moving on to data, a full Team Requests app, and then Power Automate.
+The Power Apps series continues with where app data lives and how to connect to it, then a full Team Requests app, and then Power Automate.
 
 Follow along on YouTube: [youtube.com/@powerflowpilot](https://youtube.com/@powerflowpilot)
