@@ -49,6 +49,7 @@ Only videos that have been approved as final are added here. New videos are adde
 | 07 | Variables Made Simple | 6:09 | [Tutorials/Day-07-Variables-Made-Simple](Tutorials/Day-07-Variables-Made-Simple) |
 | 08 | If and Switch Made Simple | 6:33 | [Tutorials/Day-08-If-And-Switch-Made-Simple](Tutorials/Day-08-If-And-Switch-Made-Simple) |
 | 09 | Where Does App Data Live? | 5:06 | [Tutorials/Day-09-Where-Does-App-Data-Live](Tutorials/Day-09-Where-Does-App-Data-Live) |
+| 10 | Create a SharePoint List | 6:51 | [Tutorials/Day-10-Create-A-SharePoint-List](Tutorials/Day-10-Create-A-SharePoint-List) |
 
 ## Shorts
 
@@ -74,6 +75,6 @@ Only videos that have been approved as final are added here. New videos are adde
 
 ## Coming up
 
-The Power Apps series continues with creating a SharePoint list and connecting to it, then a full Team Requests app, and then Power Automate.
+The Power Apps series continues with connecting an app to the SharePoint list, then a full Team Requests app, and then Power Automate.
 
 Follow along on YouTube: [youtube.com/@powerflowpilot](https://youtube.com/@powerflowpilot)
