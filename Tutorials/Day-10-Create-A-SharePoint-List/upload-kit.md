@@ -1,6 +1,6 @@
 # YouTube upload kit: Day 10 "Create a SharePoint List for Our Team Requests App" (FlowPilot)
 
-Status: approved on Dec 29, 2026 (IST). Length 6:51. To be scheduled on YouTube, public from Dec 30, 2026, midnight IST. Chapter times come from the final edit.
+Status: approved on Dec 29, 2026 (IST). Length 6:51. On YouTube (scheduled, public from Dec 30, 2026, midnight IST): https://youtu.be/jWUy6P2DMNY. Chapter times come from the final edit.
 Files: `power-apps-create-sharepoint-list-day10.mp4` and `thumbnail.png`.
 Playlist: Power Apps for Beginners (Full Course). Category: Education. Audience: not made for kids.
 Format: follows `../upload-kit-template.md`.
