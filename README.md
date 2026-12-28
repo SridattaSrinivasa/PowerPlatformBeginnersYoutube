@@ -69,6 +69,7 @@ Only videos that have been approved as final are added here. New videos are adde
 | 13 | Three Kinds of Cloud Flows | 0:47 | [Shorts/Short-13-Three-Kinds-Of-Cloud-Flows](Shorts/Short-13-Three-Kinds-Of-Cloud-Flows) |
 | 14 | Excel PivotTables: Rows, Columns, Values, Filters | 1:05 | [Shorts/Short-14-Excel-PivotTables](Shorts/Short-14-Excel-PivotTables) |
 | 15 | What is a Power Platform Environment? | 0:58 | [Shorts/Short-15-What-Is-A-Power-Platform-Environment](Shorts/Short-15-What-Is-A-Power-Platform-Environment) |
+| 16 | Remove Duplicates in Excel | 0:56 | [Shorts/Short-16-Excel-Remove-Duplicates](Shorts/Short-16-Excel-Remove-Duplicates) |
 
 ## Coming up
 
