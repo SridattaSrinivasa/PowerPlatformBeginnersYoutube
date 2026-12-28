@@ -70,6 +70,7 @@ Only videos that have been approved as final are added here. New videos are adde
 | 14 | Excel PivotTables: Rows, Columns, Values, Filters | 1:05 | [Shorts/Short-14-Excel-PivotTables](Shorts/Short-14-Excel-PivotTables) |
 | 15 | What is a Power Platform Environment? | 0:58 | [Shorts/Short-15-What-Is-A-Power-Platform-Environment](Shorts/Short-15-What-Is-A-Power-Platform-Environment) |
 | 16 | Remove Duplicates in Excel | 0:56 | [Shorts/Short-16-Excel-Remove-Duplicates](Shorts/Short-16-Excel-Remove-Duplicates) |
+| 17 | Power Fx: Excel Formulas, but for Apps | 1:02 | [Shorts/Short-17-Power-Fx](Shorts/Short-17-Power-Fx) |
 
 ## Coming up
 
