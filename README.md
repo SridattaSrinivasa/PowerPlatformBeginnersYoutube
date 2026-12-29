@@ -73,6 +73,7 @@ Only videos that have been approved as final are added here. New videos are adde
 | 16 | Remove Duplicates in Excel | 0:56 | [Shorts/Short-16-Excel-Remove-Duplicates](Shorts/Short-16-Excel-Remove-Duplicates) |
 | 17 | Power Fx: Excel Formulas, but for Apps | 1:02 | [Shorts/Short-17-Power-Fx](Shorts/Short-17-Power-Fx) |
 | 18 | Excel Drop-Down Lists: Pick, Don't Type | 1:01 | [Shorts/Short-18-Excel-Drop-Down-Lists](Shorts/Short-18-Excel-Drop-Down-Lists) |
+| 19 | Power Platform Developer Environments: What Changed | 1:18 | [Shorts/Short-19-Developer-Environments-What-Changed](Shorts/Short-19-Developer-Environments-What-Changed) |
 
 ## Coming up
 
