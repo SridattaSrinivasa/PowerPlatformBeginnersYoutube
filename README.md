@@ -74,6 +74,7 @@ Only videos that have been approved as final are added here. New videos are adde
 | 17 | Power Fx: Excel Formulas, but for Apps | 1:02 | [Shorts/Short-17-Power-Fx](Shorts/Short-17-Power-Fx) |
 | 18 | Excel Drop-Down Lists: Pick, Don't Type | 1:01 | [Shorts/Short-18-Excel-Drop-Down-Lists](Shorts/Short-18-Excel-Drop-Down-Lists) |
 | 19 | Power Platform Developer Environments: What Changed | 1:18 | [Shorts/Short-19-Developer-Environments-What-Changed](Shorts/Short-19-Developer-Environments-What-Changed) |
+| 20 | Excel Conditional Formatting: Make Problems Stand Out | 0:53 | [Shorts/Short-20-Excel-Conditional-Formatting](Shorts/Short-20-Excel-Conditional-Formatting) |
 
 ## Coming up
 
