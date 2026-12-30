@@ -75,6 +75,7 @@ Only videos that have been approved as final are added here. New videos are adde
 | 18 | Excel Drop-Down Lists: Pick, Don't Type | 1:01 | [Shorts/Short-18-Excel-Drop-Down-Lists](Shorts/Short-18-Excel-Drop-Down-Lists) |
 | 19 | Power Platform Developer Environments: What Changed | 1:18 | [Shorts/Short-19-Developer-Environments-What-Changed](Shorts/Short-19-Developer-Environments-What-Changed) |
 | 20 | Excel Conditional Formatting: Let the Colors Do the Checking | 0:53 | [Shorts/Short-20-Excel-Conditional-Formatting](Shorts/Short-20-Excel-Conditional-Formatting) |
+| 21 | Power BI Report vs Dashboard: What's the Difference? | 0:59 | [Shorts/Short-21-Power-BI-Report-Vs-Dashboard](Shorts/Short-21-Power-BI-Report-Vs-Dashboard) |
 
 ## Coming up
 
