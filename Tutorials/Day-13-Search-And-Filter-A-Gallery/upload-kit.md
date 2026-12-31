@@ -1,6 +1,6 @@
 # YouTube upload kit: Day 13 "Search and Filter Your Power Apps Gallery" (FlowPilot)
 
-Status: approved on Dec 31, 2026 (IST). Length 7:16. Chapter times come from the final edit.
+Status: approved on Dec 31, 2026 (IST). Length 7:16. On YouTube: https://youtu.be/lZhL-wii40g (scheduled for Jan 2, 2027, midnight IST). Chapter times come from the final edit.
 Files: `power-apps-search-filter-gallery-day13.mp4` and `thumbnail.png`.
 Playlist: Power Apps for Beginners (Full Course). Category: Education. Audience: not made for kids.
 Format: follows `../upload-kit-template.md`.
