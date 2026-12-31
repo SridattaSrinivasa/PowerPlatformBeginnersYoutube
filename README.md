@@ -77,6 +77,7 @@ Only videos that have been approved as final are added here. New videos are adde
 | 19 | Power Platform Developer Environments: What Changed | 1:18 | [Shorts/Short-19-Developer-Environments-What-Changed](Shorts/Short-19-Developer-Environments-What-Changed) |
 | 20 | Excel Conditional Formatting: Let the Colors Do the Checking | 0:53 | [Shorts/Short-20-Excel-Conditional-Formatting](Shorts/Short-20-Excel-Conditional-Formatting) |
 | 21 | Power BI Report vs Dashboard: What's the Difference? | 0:59 | [Shorts/Short-21-Power-BI-Report-Vs-Dashboard](Shorts/Short-21-Power-BI-Report-Vs-Dashboard) |
+| 22 | Excel COUNTIF vs COUNTIFS: Count Only What Matters | 1:00 | [Shorts/Short-22-Excel-COUNTIF-Vs-COUNTIFS](Shorts/Short-22-Excel-COUNTIF-Vs-COUNTIFS) |
 
 ## Coming up
 
