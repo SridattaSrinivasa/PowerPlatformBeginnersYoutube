@@ -79,6 +79,7 @@ Only videos that have been approved as final are added here. New videos are adde
 | 20 | Excel Conditional Formatting: Let the Colors Do the Checking | 0:53 | [Shorts/Short-20-Excel-Conditional-Formatting](Shorts/Short-20-Excel-Conditional-Formatting) |
 | 21 | Power BI Report vs Dashboard: What's the Difference? | 0:59 | [Shorts/Short-21-Power-BI-Report-Vs-Dashboard](Shorts/Short-21-Power-BI-Report-Vs-Dashboard) |
 | 22 | Excel COUNTIF vs COUNTIFS: Count Only What Matters | 1:00 | [Shorts/Short-22-Excel-COUNTIF-Vs-COUNTIFS](Shorts/Short-22-Excel-COUNTIF-Vs-COUNTIFS) |
+| 23 | What Is an AI Agent in Copilot Studio? | 1:02 | [Shorts/Short-23-What-Is-An-AI-Agent-In-Copilot-Studio](Shorts/Short-23-What-Is-An-AI-Agent-In-Copilot-Studio) |
 
 ## Coming up
 
