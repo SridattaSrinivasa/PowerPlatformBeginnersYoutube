@@ -41,9 +41,9 @@ theme=f"""<?xml version="1.0" encoding="UTF-8" ?>
 {header}
 <b:if cond='data:view.isHomepage'>{hero}</b:if>
 <main id='main'>
-<b:section class='main' id='main-section' maxwidgets='1' name='Main' showaddelement='no'>
+<b:section class='main' id='main-section' name='Main'>
 <b:widget id='Blog1' locked='true' title='Blog Posts' type='Blog' version='2' visible='true'>
-<b:includable id='main' var='this'>
+<b:includable id='main' var='top'>
 <b:if cond='data:view.isSingleItem'>
 <b:loop values='data:posts' var='post'>
 <article class='post'>
