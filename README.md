@@ -51,6 +51,7 @@ Only videos that have been approved as final are added here. New videos are adde
 | 09 | Where Does App Data Live? | 5:06 | [Tutorials/Day-09-Where-Does-App-Data-Live](Tutorials/Day-09-Where-Does-App-Data-Live) |
 | 10 | Create a SharePoint List | 6:51 | [Tutorials/Day-10-Create-A-SharePoint-List](Tutorials/Day-10-Create-A-SharePoint-List) |
 | 11 | Show Our Data in a Gallery | 6:53 | [Tutorials/Day-11-Show-Our-Data-In-A-Gallery](Tutorials/Day-11-Show-Our-Data-In-A-Gallery) |
+| 12 | Make a Gallery Look Great | 7:50 | [Tutorials/Day-12-Make-A-Gallery-Look-Great](Tutorials/Day-12-Make-A-Gallery-Look-Great) |
 
 ## Shorts
 
