@@ -55,7 +55,7 @@ theme=f"""<?xml version="1.0" encoding="UTF-8" ?>
 <b:else/>
 <section class='list'><div class='wrap'>
 <b:if cond='data:view.isHomepage'><h2>Latest guides</h2><b:elseif cond='data:view.search.label'/><h1><data:view.search.label/> guides</h1><b:elseif cond='data:view.search.query'/><h1>Search results for &#8220;<data:view.search.query/>&#8221;</h1><b:else/><h1>All guides</h1></b:if>
-<b:if cond='data:posts.empty'><p class='none'>We don&#39;t have a guide here yet. New ones are on the way. <a href='/'>See the latest guides</a> or <a href='{YT}'>watch our videos</a>.</p><b:else/>
+<b:if cond='data:posts.empty'><b:if cond='data:view.isHomepage'><p class='none'>Our first guides are on the way. Until then, you can <a href='{YT}'>watch our videos</a>.</p><b:else/><p class='none'>We don&#39;t have a guide here yet. New ones are on the way. <a href='/'>See the latest guides</a> or <a href='{YT}'>watch our videos</a>.</p></b:if><b:else/>
 <div class='grid'><b:loop values='data:posts' var='post'>{card}</b:loop></div></b:if>
 <p class='pager'><b:if cond='data:newerPageUrl'><a class='btn' expr:href='data:newerPageUrl'>Newer guides</a></b:if><b:if cond='data:olderPageUrl'><a class='btn' expr:href='data:olderPageUrl'>Older guides</a></b:if></p>
 </div></section>

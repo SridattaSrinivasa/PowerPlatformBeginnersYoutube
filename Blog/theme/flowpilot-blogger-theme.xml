@@ -73,7 +73,7 @@ a{color:var(--link)}img,svg{max-width:100%}h1,h2,h3{line-height:1.2;text-wrap:ba
 .fp-video{display:block;position:relative;aspect-ratio:16/9;margin:24px 0}.fp-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:8px}
 .fp-video img{width:100%;height:100%;object-fit:cover;border-radius:8px;display:block}
 a.fp-video:after{content:"\25B6  Play video";position:absolute;left:16px;bottom:16px;background:var(--yellow);color:var(--navy);font-weight:600;font-size:16px;padding:8px 16px;border-radius:6px}
-@media(max-width:1000px){.top .wrap{flex-wrap:wrap;gap:0 20px;padding-top:12px}.top nav{order:3;width:100%;overflow-x:auto;padding-bottom:6px;margin:4px -11px 0}.cols{grid-template-columns:minmax(0,740px);justify-content:center}.toc{display:none}}
+@media(max-width:1000px){.top .wrap{flex-wrap:wrap;gap:0 20px;padding-top:12px}.top nav{order:3;width:100%;overflow-x:auto;padding-bottom:6px;margin:4px -11px 0}.cols{grid-template-columns:minmax(0,740px);justify-content:center}.toc{display:none}.phead .wrap{max-width:780px}}
 @media(max-width:800px){.hero .wrap{grid-template-columns:minmax(0,1fr);gap:36px;padding-top:40px;padding-bottom:48px}.grid,.grid .card:only-child{grid-template-columns:minmax(0,1fr)}.grid .card:only-child{gap:0}.grid .card:only-child h3{font-size:24px}.foot>div{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.foot>div>div{grid-column:1/-1}}
 @media(max-width:480px){.find input{width:112px}.find button{padding:0 10px}.brand{font-size:20px;gap:7px}.mark{width:34px;height:34px}.top .wrap{gap:0 8px}}
 
@@ -98,7 +98,7 @@ a.fp-video:after{content:"\25B6  Play video";position:absolute;left:16px;bottom:
 <b:else/>
 <section class='list'><div class='wrap'>
 <b:if cond='data:view.isHomepage'><h2>Latest guides</h2><b:elseif cond='data:view.search.label'/><h1><data:view.search.label/> guides</h1><b:elseif cond='data:view.search.query'/><h1>Search results for &#8220;<data:view.search.query/>&#8221;</h1><b:else/><h1>All guides</h1></b:if>
-<b:if cond='data:posts.empty'><p class='none'>We don&#39;t have a guide here yet. New ones are on the way. <a href='/'>See the latest guides</a> or <a href='https://www.youtube.com/@powerflowpilot'>watch our videos</a>.</p><b:else/>
+<b:if cond='data:posts.empty'><b:if cond='data:view.isHomepage'><p class='none'>Our first guides are on the way. Until then, you can <a href='https://www.youtube.com/@powerflowpilot'>watch our videos</a>.</p><b:else/><p class='none'>We don&#39;t have a guide here yet. New ones are on the way. <a href='/'>See the latest guides</a> or <a href='https://www.youtube.com/@powerflowpilot'>watch our videos</a>.</p></b:if><b:else/>
 <div class='grid'><b:loop values='data:posts' var='post'><article class='card'><a expr:href='data:post.url'><b:if cond='data:post.featuredImage'><img alt='' expr:src='resizeImage(data:post.featuredImage, 640, "16:9")' height='360' loading='lazy' width='640'/><b:else/><span class='noimg'/></b:if></a><div><b:if cond='data:post.labels'><span class='tag'><data:post.labels.first.name/></span></b:if><h3><a expr:href='data:post.url'><data:post.title/></a></h3><p><b:eval expr='snippet(data:post.snippets.long, {length: 130, links: false})'/></p></div></article></b:loop></div></b:if>
 <p class='pager'><b:if cond='data:newerPageUrl'><a class='btn' expr:href='data:newerPageUrl'>Newer guides</a></b:if><b:if cond='data:olderPageUrl'><a class='btn' expr:href='data:olderPageUrl'>Older guides</a></b:if></p>
 </div></section>
