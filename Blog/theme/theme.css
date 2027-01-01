@@ -68,3 +68,5 @@ a.fp-video:after{content:"\25B6  Play video";position:absolute;left:16px;bottom:
 
 .fp-disc{margin-top:40px;padding:18px 20px;border:1px solid #dcd9ea;border-radius:8px;background:#f7f6fc;font-size:16px;line-height:1.6;color:var(--soft)}.foot .small a{color:#fff}
 @media(max-width:480px){.fp-post table{font-size:15px}.fp-post th,.fp-post td{padding:9px 8px}.fp-post td code{padding:1px 3px;font-size:13px}}
+.fp-post th code{white-space:nowrap;background:none;padding:0}
+.fp-post .fp-syntax{padding:14px 16px;background:#f4f1fc;border:1px solid #cfc8e8;border-radius:8px}.fp-post .fp-syntax code{background:none;padding:0}
