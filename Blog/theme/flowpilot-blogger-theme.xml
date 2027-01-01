@@ -78,6 +78,7 @@ a.fp-video:after{content:"\25B6  Play video";position:absolute;left:16px;bottom:
 @media(max-width:480px){.find input{width:112px}.find button{padding:0 10px}.brand{font-size:20px;gap:7px}.mark{width:34px;height:34px}.top .wrap{gap:0 8px}}
 
 .fp-disc{margin-top:40px;padding:18px 20px;border:1px solid #dcd9ea;border-radius:8px;background:#f7f6fc;font-size:16px;line-height:1.6;color:var(--soft)}.foot .small a{color:#fff}
+@media(max-width:480px){.fp-post table{font-size:15px}.fp-post th,.fp-post td{padding:9px 8px}.fp-post td code{padding:1px 3px;font-size:13px}}
 
 ]]></b:skin>
 </head>
