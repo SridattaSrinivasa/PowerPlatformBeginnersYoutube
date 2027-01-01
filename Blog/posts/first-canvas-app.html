@@ -1,0 +1,107 @@
+<p class="fp-lead">Have you ever filled in a paper form or a messy spreadsheet and thought, "There should be an app for this"? With Power Apps, we can make that app ourselves. But where do we begin?</p>
+<p>We begin small. In this guide we'll create a blank app, put a message on its screen, save it, run it, and find it again. Then we'll make it do something useful with three short formulas.</p>
+
+<div class="fp-box"><strong>The short version</strong>
+<ol><li>Go to <a href="https://make.powerapps.com">make.powerapps.com</a> and select <strong>Create</strong>, then <strong>Create from blank</strong>.</li>
+<li>Choose <strong>Tablet</strong>.</li>
+<li>Select <strong>Insert</strong>, then <strong>Text</strong>, and type a message.</li>
+<li>Select <strong>Save</strong>, name the app, and select <strong>Play</strong>.</li></ol></div>
+
+<p>Prefer to watch? The video covers steps 1 to 6 in about five minutes.</p>
+<a class="fp-video" href="https://youtu.be/Od0F29Zza3c" aria-label="Play the video: Build your first Power App"><img src="images/00-first-power-app-cover.png" alt="Your first app in Power Apps, no coding needed"/></a>
+
+<h2>What is a canvas app?</h2>
+<p>Think of a painter's canvas. It starts empty, and we decide what goes where: a title here, a button there. A <strong>canvas app</strong> works the same way. We place each item on the screen ourselves, and then tell it how to behave with short formulas, a little like the ones in Excel.</p>
+
+<h2>What we need before we start</h2>
+<ul><li>A web browser. There's nothing to install.</li>
+<li>A <strong>work or school account</strong> that can use Power Apps. A personal address, such as one ending in gmail.com or outlook.com, won't work for the normal sign-in.</li>
+<li>No licence yet? Microsoft offers a <a href="https://learn.microsoft.com/power-apps/maker/signup-for-powerapps">free 30-day trial</a>.</li></ul>
+
+<h2>Step 1: Create a blank app</h2>
+<p>Sign in at <a href="https://make.powerapps.com">make.powerapps.com</a>. In the menu on the left, select <strong>Create</strong>, and then select <strong>Create from blank</strong>.</p>
+<figure><img src="images/01-create-from-blank.jpg" alt="The Create page in Power Apps with Create marked 1 in the left menu and Create from blank marked 2" loading="lazy"/><figcaption>Select Create, then Create from blank.</figcaption></figure>
+<p>There are quicker ways to start, such as from existing data. We're choosing blank on purpose, because building each piece ourselves is the best way to see how an app works.</p>
+
+<h2>Step 2: Choose a size</h2>
+<p>Power Apps asks what size the app should be. Which one is right?</p>
+<figure><img src="images/02-choose-app-size.jpg" alt="The Start with a blank canvas dialog showing Responsive, Tablet and Phone, with Tablet highlighted" loading="lazy"/><figcaption>We pick Tablet for our first app.</figcaption></figure>
+<table><thead><tr><th>Size</th><th>What it means</th><th>Good for</th></tr></thead><tbody>
+<tr><th>Responsive</th><td>Adapts to desktop, tablet and phone screens</td><td>An app people will open on many devices</td></tr>
+<tr><th>Tablet</th><td>A wide screen</td><td>Learning, and apps used mostly on a laptop or tablet</td></tr>
+<tr><th>Phone</th><td>A tall, narrow screen</td><td>An app people will use on the move</td></tr></tbody></table>
+<p>Select <strong>Tablet</strong>. Responsive is the most flexible, but it needs more layout work, so we'll leave it for later. If Power Apps asks for a name at this point, type one and select <strong>Create</strong>.</p>
+
+<h2>Step 3: Meet Power Apps Studio</h2>
+<p>Our app opens in <strong>Power Apps Studio</strong>, the place where we design it. If a welcome message appears, select <strong>Skip</strong>. The screen looks busy at first, but we only need four areas today. This picture was taken a little later, so our message is already on the screen.</p>
+<figure><img src="images/03-power-apps-studio-areas.jpg" alt="Power Apps Studio with the canvas marked 1, the tree view 2, the Properties pane 3 and the formula bar 4" loading="lazy"/><figcaption>The four areas we'll use the most.</figcaption></figure>
+<table><thead><tr><th>Area</th><th>What it's for</th></tr></thead><tbody>
+<tr><th>1. Canvas</th><td>The app's screen, as people will see it</td></tr>
+<tr><th>2. Tree view</th><td>A list of every screen and every item in the app</td></tr>
+<tr><th>3. Properties pane</th><td>The settings of whatever we've selected, such as its text, size and colour</td></tr>
+<tr><th>4. Formula bar</th><td>The same settings, written as formulas</td></tr></tbody></table>
+
+<h2>Step 4: Put a message on the screen</h2>
+<p>Select <strong>Insert</strong> at the top, and then select <strong>Text</strong>. A small text label appears on the canvas.</p>
+<figure><img src="images/04-insert-text-label.jpg" alt="The Insert menu open in Power Apps Studio with Text highlighted in the Recommended list" loading="lazy"/><figcaption>Text is near the top of the Insert list.</figcaption></figure>
+<p>Keep the label selected. In the Properties pane, find <strong>Text</strong> and type a message. We used "Hello, FlowPilot!", but any words will do.</p>
+<figure><img src="images/05-type-the-text.jpg" alt="The Text box in the Properties pane with Hello, FlowPilot! typed in it" loading="lazy"/><figcaption>Type the message in the Text property.</figcaption></figure>
+<p>Now drag the label to the middle of the screen, and pull a corner handle to make it bigger. The words themselves are still tiny, aren't they? The box grew, but the letters didn't. Scroll down the Properties pane to <strong>Font size</strong> and change it to <strong>40</strong>.</p>
+<figure><img src="images/06-font-size-40.jpg" alt="The Properties pane scrolled to Styles, with 40 typed in Font size" loading="lazy"/><figcaption>Font size changes the letters. The handles only change the box.</figcaption></figure>
+
+<h2>Step 5: Save the app</h2>
+<p>Select the <strong>Save</strong> icon at the top right. The first time, Power Apps asks for a name. We typed "My First App", and you can use any name you like. Then select <strong>Save</strong>.</p>
+<figure><img src="images/07-save-and-name-the-app.jpg" alt="The Save as dialog with the name My First App" loading="lazy"/><figcaption>We only need to name it once.</figcaption></figure>
+<p>Power Apps also saves our work every two minutes by default. It's still a good habit to select <strong>Save</strong> before closing the browser.</p>
+
+<h2>Step 6: Play it, then find it again</h2>
+<p>Select the <strong>Play</strong> button at the top right, or press <strong>F5</strong>. This is a preview of what people will see: no panes, no menus, only the app.</p>
+<figure><img src="images/08-preview-the-app.jpg" alt="The app running in preview mode, showing Hello, FlowPilot!" loading="lazy"/><figcaption>Our first app, running.</figcaption></figure>
+<p>Select the <strong>X</strong> at the top right to go back to editing. When you've finished, select <strong>Back</strong> and then <strong>Leave</strong>. On the left, select <strong>Apps</strong>, and there it is.</p>
+<figure><img src="images/09-find-the-app-in-apps.jpg" alt="The Apps list with My First App highlighted" loading="lazy"/><figcaption>Our app, waiting in the Apps list.</figcaption></figure>
+<div class="fp-box"><strong>Can't see the app in the list?</strong><p>Don't worry, it isn't lost. A new app can take a few minutes to appear. Wait a little, then refresh the page.</p></div>
+
+<h2>Three real-life examples</h2>
+<p>Our app shows the same words to everyone, every day. A printed sign could do that! So what can an app do that a sign can't? Let's give it a formula.</p>
+<p>Open the app again by selecting the pencil icon next to its name. Select the label, check that the box to the left of the formula bar says <strong>Text</strong>, and replace what's in the formula bar with one of these. Power Apps already shows the equals sign, so we don't type it.</p>
+<h3>1. A welcome screen that knows our name</h3>
+<p>For a team app, a personal welcome is a nice start:</p>
+<div class="fp-code"><pre><code>&quot;Hello, &quot; &amp; User().FullName &amp; &quot;!&quot;</code></pre></div>
+<figure><img src="images/10-example-greet-by-name.png" alt="The formula in the formula bar, and the app showing Hello, Priya Sharma!" loading="lazy"/><figcaption>The name comes from the account the person signed in with.</figcaption></figure>
+<h3>2. Today's date on a reception desk</h3>
+<p>A visitor sign-in screen should show the right date, without anyone changing it each morning:</p>
+<div class="fp-code"><pre><code>&quot;Today is &quot; &amp; Text(Today(), DateTimeFormat.LongDate)</code></pre></div>
+<figure><img src="images/11-example-todays-date.png" alt="The formula in the formula bar, and the app showing Today is Friday, January 1, 2027" loading="lazy"/><figcaption>The order of the day and month follows the person's language settings.</figcaption></figure>
+<h3>3. Days left until a deadline</h3>
+<p>How long until the project is due? Type your own date inside <code>Date</code>, as year, month, day:</p>
+<div class="fp-code"><pre><code>&quot;Days to go: &quot; &amp; DateDiff(Today(), Date(2027, 3, 31))</code></pre></div>
+<figure><img src="images/12-example-days-to-go.png" alt="The formula in the formula bar, and the app showing Days to go: 89" loading="lazy"/><figcaption>On January 1, 2027, there were 89 days left.</figcaption></figure>
+<div class="fp-box"><strong>Does the date change at midnight?</strong><p>Not while the app stays open. <code>Today()</code> is worked out when the app starts, so close the app and open it again to see the new day.</p></div>
+
+<h2>The syntax, part by part</h2>
+<p>All three formulas are built from the same few pieces:</p>
+<table><thead><tr><th>Part</th><th>What it means</th></tr></thead><tbody>
+<tr><th><code>"Hello, "</code></th><td>Words to show exactly as typed. They go inside double quote marks, and the space before the closing mark keeps the words apart.</td></tr>
+<tr><th><code>&amp;</code></th><td>Joins two pieces of text together</td></tr>
+<tr><th><code>User()</code></th><td>The person using the app. <code>.FullName</code> picks out their name.</td></tr>
+<tr><th><code>Today()</code></th><td>Today's date. The brackets stay empty, but we still type them.</td></tr>
+<tr><th><code>Text()</code></th><td>Turns a date or number into text, in the format we ask for</td></tr>
+<tr><th><code>DateDiff()</code></th><td>Counts from the first date to the second, in days unless we ask for another unit</td></tr></tbody></table>
+<p>One thing to watch: in regions that write decimals with a comma, such as 2,5, Power Apps uses a semicolon instead of a comma between the parts of a formula.</p>
+<p>For every detail, see Microsoft's own pages: <a href="https://learn.microsoft.com/power-platform/power-fx/reference/function-user">User</a>, <a href="https://learn.microsoft.com/power-platform/power-fx/reference/function-now-today-istoday">Today</a>, <a href="https://learn.microsoft.com/power-platform/power-fx/reference/function-text">Text</a> and <a href="https://learn.microsoft.com/power-platform/power-fx/reference/function-dateadd-datediff">DateDiff</a>.</p>
+
+<h2>Four mistakes that catch beginners</h2>
+<ol><li><strong>Forgetting the quote marks in the formula bar.</strong> In the Properties pane we can type plain words. In the formula bar, words need quote marks, or Power Apps thinks they're the names of things in our app and shows an error.</li>
+<li><strong>Changing the wrong thing.</strong> The Properties pane shows whatever is selected. If we can't find <strong>Font size</strong>, we've probably selected the screen. Select the label first.</li>
+<li><strong>Expecting everyone to see it straight away.</strong> A new app starts with only us. Our teammates can't use it until we <a href="https://learn.microsoft.com/power-apps/maker/canvas-apps/share-app">share it</a>.</li>
+<li><strong>Mixing up Save and Publish.</strong> <strong>Save</strong> keeps our changes. <strong>Publish</strong> sends them to the people we've shared the app with.</li></ol>
+
+<h2>Your turn</h2>
+<p>Can you make the label say "Good morning!" before noon, and "Good afternoon!" after that? Here's a hint: <code>Hour(Now())</code> gives the current hour, from 0 to 23, and <code>If</code> chooses between two answers.</p>
+<details><summary>Show the answer</summary><div class="fp-code"><pre><code>If(Hour(Now()) &lt; 12, &quot;Good morning!&quot;, &quot;Good afternoon!&quot;)</code></pre></div><p>If the hour is less than 12, we see the first message. Otherwise, we see the second.</p></details>
+
+<h2>Keep learning</h2>
+<ul><li>Next: <a href="https://youtu.be/a3T9qVMTRQQ">A tour of Power Apps Studio (video)</a></li>
+<li>When you're ready for more: <a href="https://powerflowpilot.blogspot.com/2026/12/power-apps-variables-explained-set-vs.html">Power Apps variables explained: Set vs UpdateContext</a></li>
+<li>Microsoft Learn: <a href="https://learn.microsoft.com/power-apps/maker/canvas-apps/create-blank-app">Create a blank canvas app</a>, <a href="https://learn.microsoft.com/power-apps/maker/canvas-apps/save-publish-app">Save and publish</a> and <a href="https://learn.microsoft.com/power-apps/maker/canvas-apps/preview-app">Preview an app</a></li></ul>
+<p class="fp-note">Checked against Microsoft Learn in January 2027. Power Apps screens change from time to time, so yours may look slightly different.</p>
