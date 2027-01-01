@@ -81,6 +81,7 @@ Only videos that have been approved as final are added here. New videos are adde
 | 21 | Power BI Report vs Dashboard: What's the Difference? | 0:59 | [Shorts/Short-21-Power-BI-Report-Vs-Dashboard](Shorts/Short-21-Power-BI-Report-Vs-Dashboard) |
 | 22 | Excel COUNTIF vs COUNTIFS: Count Only What Matters | 1:00 | [Shorts/Short-22-Excel-COUNTIF-Vs-COUNTIFS](Shorts/Short-22-Excel-COUNTIF-Vs-COUNTIFS) |
 | 23 | What Is an AI Agent in Copilot Studio? | 1:02 | [Shorts/Short-23-What-Is-An-AI-Agent-In-Copilot-Studio](Shorts/Short-23-What-Is-An-AI-Agent-In-Copilot-Studio) |
+| 24 | Excel Color Scales and Icon Sets in Under a Minute | 0:55 | [Shorts/Short-24-Excel-Color-Scales-And-Icon-Sets](Shorts/Short-24-Excel-Color-Scales-And-Icon-Sets) |
 
 ## Coming up
 
