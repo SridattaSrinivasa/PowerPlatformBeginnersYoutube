@@ -1,0 +1,129 @@
+<p class="fp-lead">We have a list of products, and someone asks, "How much is the mouse?" With four rows, we just look. With four thousand, we want Excel to look for us. But which function should we use: the famous VLOOKUP, or the newer XLOOKUP?</p>
+<p>Both find a value in one column and bring back something from the same row. In this guide we'll use them side by side on one small list, and see where each one can trip us up.</p>
+
+<div class="fp-box"><strong>The short answer</strong>
+<ul><li>Use <strong>XLOOKUP</strong> if everyone who opens the file has Microsoft 365, Excel 2021 or a later version.</li>
+<li>Use <strong>VLOOKUP</strong> if the file must also work in Excel 2019, Excel 2016 or older, where XLOOKUP isn't available.</li>
+<li>Old VLOOKUP formulas that work can stay as they are. There's no need to replace them all.</li></ul></div>
+
+<p>Prefer to watch? This Short shows the main differences in about a minute.</p>
+<a class="fp-video" href="https://youtu.be/EPJmlEFNeO4" aria-label="Play the video: VLOOKUP vs XLOOKUP, 4 reasons to switch"><img src="images/00-xlookup-vs-vlookup-cover.png" alt="XLOOKUP vs VLOOKUP: which one should we use?"/></a>
+
+<h2>XLOOKUP and VLOOKUP at a glance</h2>
+<table><thead><tr><th></th><th>VLOOKUP</th><th>XLOOKUP</th></tr></thead><tbody>
+<tr><th>We tell it</th><td>A table and a column number</td><td>Where to look and what to return</td></tr>
+<tr><th>If we don't choose a match type</th><td>Approximate match</td><td>Exact match</td></tr>
+<tr><th>Looks to the left</th><td>No</td><td>Yes</td></tr>
+<tr><th>Message when nothing is found</th><td>Needs <code>IFNA</code> around it</td><td>Built in</td></tr>
+<tr><th>Works in Excel 2016 and 2019</th><td>Yes</td><td>No</td></tr></tbody></table>
+
+<h2>The list we'll use</h2>
+<p>To follow along, type this list into a blank sheet, starting in cell <strong>A1</strong>. Then type <strong>Mouse</strong> in cell <strong>E2</strong>. That's the product we want to find.</p>
+<table><thead><tr><th>ID</th><th>Product</th><th>Price</th></tr></thead><tbody>
+<tr><td>P01</td><td>Keyboard</td><td>45</td></tr><tr><td>P02</td><td>Mouse</td><td>20</td></tr><tr><td>P03</td><td>Monitor</td><td>180</td></tr><tr><td>P04</td><td>Webcam</td><td>60</td></tr></tbody></table>
+<p>The products and prices are only examples. If your own list sits in different cells, change the ranges in the formulas to match.</p>
+
+<h2>Find a price with VLOOKUP</h2>
+<p>In cell <strong>F2</strong>, enter:</p>
+<div class="fp-code"><pre><code>=VLOOKUP(E2, B2:C5, 2, FALSE)</code></pre></div>
+<figure><img src="images/01-vlookup-formula-example.png" alt="VLOOKUP formula in F2 finding Mouse in the Product column and returning 20 from the Price column" loading="lazy"/><figcaption>VLOOKUP finds Mouse and returns 20.</figcaption></figure>
+<p>Read it as four small answers:</p>
+<ol><li><code>E2</code>: what are we looking for?</li>
+<li><code>B2:C5</code>: which table is it in? The product names must be in the <strong>first</strong> column of this range.</li>
+<li><code>2</code>: which column of that range holds the answer? Product is 1, Price is 2.</li>
+<li><code>FALSE</code>: should it match exactly? Yes, please.</li></ol>
+<p>That last word looks small, but it matters. If we leave it out, VLOOKUP uses an approximate match, which expects the first column to be sorted. Our list isn't sorted, so we could get the wrong price with no warning at all.</p>
+
+<h2>Find the same price with XLOOKUP</h2>
+<p>Now replace the formula in <strong>F2</strong> with this one:</p>
+<div class="fp-code"><pre><code>=XLOOKUP(E2, B2:B5, C2:C5)</code></pre></div>
+<figure><img src="images/02-xlookup-formula-example.png" alt="XLOOKUP formula in F2 searching B2 to B5 and returning 20 from C2 to C5" loading="lazy"/><figcaption>The same answer, with nothing to count.</figcaption></figure>
+<p>It reads almost like a sentence: find <code>E2</code>, look in <code>B2:B5</code>, and bring back the matching value from <code>C2:C5</code>. There's no column number, and no <code>FALSE</code>, because XLOOKUP looks for an exact match unless we ask for something else.</p>
+
+<h2>What happens when someone inserts a column?</h2>
+<p>Here's a puzzle. Both formulas work today. Tomorrow, a colleague adds a <strong>Stock</strong> column between Product and Price. Which formula still gives the price?</p>
+<figure><img src="images/03-insert-column-vlookup-breaks.png" alt="After a Stock column is inserted, VLOOKUP returns 30 from Stock while XLOOKUP still returns the price, 20" loading="lazy"/><figcaption>Same list, one new column, two different answers.</figcaption></figure>
+<p>Excel adjusts the ranges in both formulas, but the <code>2</code> inside VLOOKUP is just a number we typed. It stays 2, and column 2 is now Stock. XLOOKUP points at the Price column itself, so it moves along with it.</p>
+<p>The worrying part is that VLOOKUP shows no error. It shows 30, which looks like a perfectly good price.</p>
+
+<h2>Can it look to the left?</h2>
+<p>Let's go back to our original list. This time we know the product name and want its ID, which sits to the <strong>left</strong> of the name. VLOOKUP only returns columns from its table, and the search column must come first, so it can't do this on its own. XLOOKUP doesn't mind:</p>
+<div class="fp-code"><pre><code>=XLOOKUP(E2, B2:B5, A2:A5)</code></pre></div>
+<figure><img src="images/04-xlookup-looks-left.png" alt="XLOOKUP finding Mouse in the Product column and returning P02 from the ID column on its left" loading="lazy"/><figcaption>Search one column, return any other.</figcaption></figure>
+
+<h2>What if there's no match?</h2>
+<p>Type <strong>Tablet</strong> in E2. It isn't in our list, so both functions show <code>#N/A</code>. That's correct, but not very friendly.</p>
+<p>With VLOOKUP, we wrap the formula in <code>IFNA</code>:</p>
+<div class="fp-code"><pre><code>=IFNA(VLOOKUP(E2, B2:C5, 2, FALSE), &quot;Not found&quot;)</code></pre></div>
+<p>With XLOOKUP, the message is simply the fourth part of the formula:</p>
+<div class="fp-code"><pre><code>=XLOOKUP(E2, B2:B5, C2:C5, &quot;Not found&quot;)</code></pre></div>
+<figure><img src="images/05-not-found-message.png" alt="Three formulas looking for Tablet: plain VLOOKUP shows #N/A, VLOOKUP with IFNA and XLOOKUP both show Not found" loading="lazy"/><figcaption>The same search, written three ways.</figcaption></figure>
+
+<h2>Two extras XLOOKUP makes easy</h2>
+<h3>Bring back several columns at once</h3>
+<p>Type <strong>P03</strong> in E2, make sure the cell to the right of F2 is empty, and enter this in F2:</p>
+<div class="fp-code"><pre><code>=XLOOKUP(E2, A2:A5, B2:C5)</code></pre></div>
+<figure><img src="images/06-xlookup-returns-two-columns.png" alt="One XLOOKUP formula returning both Monitor and 180 for the ID P03" loading="lazy"/><figcaption>One formula, two answers.</figcaption></figure>
+<p>We gave it two columns to return, so it fills two cells.</p>
+<h3>Find the last match instead of the first</h3>
+<p>Suppose a product appears several times, with the newest price at the bottom. XLOOKUP normally stops at the first match. Ending the formula with <code>-1</code> makes it search from the bottom up:</p>
+<div class="fp-code"><pre><code>=XLOOKUP(E2, B2:B5, C2:C5, &quot;Not found&quot;, 0, -1)</code></pre></div>
+<p>The <code>0</code> means exact match, and the <code>-1</code> means start from the last row.</p>
+
+<h2>The syntax, part by part</h2>
+<p>We've now met every part of both functions. Here they are in one place to come back to. Square brackets mean a part is optional, and we don't type the brackets in our formulas.</p>
+<h3>XLOOKUP syntax</h3>
+<p class="fp-syntax"><code>=XLOOKUP(lookup_value, lookup_array, return_array, [if_not_found], [match_mode], [search_mode])</code></p>
+<table><thead><tr><th>Part</th><th>What it means</th></tr></thead><tbody>
+<tr><th><code>lookup_value</code></th><td>What are we looking for?</td></tr>
+<tr><th><code>lookup_array</code></th><td>Where should Excel look for it?</td></tr>
+<tr><th><code>return_array</code></th><td>Where is the answer we want back?</td></tr>
+<tr><th><code>if_not_found</code><br/>(optional)</th><td>What to show if there's no match. If we leave it out, we get <code>#N/A</code>.</td></tr>
+<tr><th><code>match_mode</code><br/>(optional)</th><td><code>0</code> exact match (used if we leave it out)<br/><code>-1</code> exact match, or the next smaller value<br/><code>1</code> exact match, or the next larger value<br/><code>2</code> wildcard match, such as <code>Key*</code></td></tr>
+<tr><th><code>search_mode</code><br/>(optional)</th><td><code>1</code> first to last (used if we leave it out)<br/><code>-1</code> last to first<br/><code>2</code> and <code>-2</code> are binary searches for sorted lists, and beginners can skip them</td></tr></tbody></table>
+<h3>VLOOKUP syntax</h3>
+<p class="fp-syntax"><code>=VLOOKUP(lookup_value, table_array, col_index_num, [range_lookup])</code></p>
+<table><thead><tr><th>Part</th><th>What it means</th></tr></thead><tbody>
+<tr><th><code>lookup_value</code></th><td>What are we looking for?</td></tr>
+<tr><th><code>table_array</code></th><td>Which table is it in? The value we look for must be in its first column.</td></tr>
+<tr><th><code>col_index_num</code></th><td>Which column of that table holds the answer? The first column is 1.</td></tr>
+<tr><th><code>range_lookup</code><br/>(optional)</th><td><code>FALSE</code> exact match<br/><code>TRUE</code> approximate match (used if we leave it out)</td></tr></tbody></table>
+<p>For every detail, see Microsoft's own pages: <a href="https://support.microsoft.com/en-us/excel/functions/xlookup-function">XLOOKUP function</a> and <a href="https://support.microsoft.com/en-us/excel/functions/vlookup-function">VLOOKUP function</a>.</p>
+
+<h2>Three real-life examples</h2>
+<p>In real work, the list and the formula usually sit on different sheets. That's fine. We put the sheet's name and an exclamation mark before the range, like <code>Employees!A2:A5</code>. The dollar signs hold the range in place when we copy the formula down.</p>
+<h3>1. Find an employee's department</h3>
+<p>Leave requests arrive with only an employee ID. Which department should each one go to? The <strong>Employees</strong> sheet knows, so in cell C2 of the requests sheet we enter:</p>
+<div class="fp-code"><pre><code>=XLOOKUP(A2, Employees!$A$2:$A$5, Employees!$C$2:$C$5)</code></pre></div>
+<figure><img src="images/07-example-employee-department.png" alt="An Employees sheet and a Leave requests sheet, with XLOOKUP filling in HR, Sales and IT from the employee IDs" loading="lazy"/><figcaption>Copy it down, and every request gets its department.</figcaption></figure>
+<h3>2. Turn marks into grades</h3>
+<p>A student scores 78. There's no row for 78 in the grade table, and there shouldn't be: it falls between 70 and 85. This is where an approximate match is exactly what we want:</p>
+<div class="fp-code"><pre><code>=XLOOKUP(B2, Grades!$A$2:$A$5, Grades!$B$2:$B$5, &quot;No grade&quot;, -1)</code></pre></div>
+<figure><img src="images/08-example-marks-to-grades.png" alt="A Grades sheet with starting marks 0, 50, 70 and 85, and a Results sheet where 78 becomes B, 91 becomes A and 50 becomes C" loading="lazy"/><figcaption>78 isn't in the table, so Excel uses the next smaller mark, 70, and returns B.</figcaption></figure>
+<p>The <code>-1</code> means "exact match, or the next smaller value". It's the fifth part of the formula here. In the last-match example, <code>-1</code> was the sixth part, where it sets the search direction. VLOOKUP can do this too, with <code>TRUE</code> at the end, as long as the marks are sorted from smallest to largest:</p>
+<div class="fp-code"><pre><code>=VLOOKUP(B2, Grades!$A$2:$B$5, 2, TRUE)</code></pre></div>
+<h3>3. Get a customer's name and phone number</h3>
+<p>An order is late and we need to call the customer, but the order shows only a customer ID. One formula in C2 brings back both the name and the phone number:</p>
+<div class="fp-code"><pre><code>=XLOOKUP(B2, Customers!$A$2:$A$5, Customers!$B$2:$C$5)</code></pre></div>
+<figure><img src="images/09-example-customer-phone.png" alt="A Customers sheet and an Orders sheet, with XLOOKUP returning the name and phone number for each customer ID" loading="lazy"/><figcaption>Two columns to return, so the name and phone number arrive together.</figcaption></figure>
+<div class="fp-box"><strong>Does your sheet name have a space in it?</strong><p>Put single quote marks around the name: <code>'Staff list'!A2:A5</code>. If we select the range with the mouse while writing the formula, Excel adds them for us.</p></div>
+
+<h2>Four mistakes that catch beginners</h2>
+<ol><li><strong>Leaving out FALSE in VLOOKUP.</strong> This is the quiet one, because a wrong answer can look right. Add <code>FALSE</code> unless you really want an approximate match.</li>
+<li><strong>Giving XLOOKUP a column number.</strong> The third part is a range, such as <code>C2:C5</code>, not a number.</li>
+<li><strong>Using ranges of different heights.</strong> In our examples, <code>B2:B5</code> needs <code>C2:C5</code>. Pairing it with <code>C2:C6</code> gives an error.</li>
+<li><strong>Copying the formula down without locking the ranges.</strong> The ranges slide down too, and rows go missing. Add dollar signs to hold them in place: <code>=XLOOKUP(E2, $B$2:$B$5, $C$2:$C$5)</code>.</li></ol>
+<div class="fp-box"><strong>Still seeing #N/A when the value is clearly there?</strong><p>Look for an extra space after a word, or a number stored as text on one side. To us they look the same, but to Excel they are different.</p></div>
+
+<h2>So, which one should we use?</h2>
+<p>For a new workbook in a current version of Excel, start with XLOOKUP. It's easier to read, and it copes better when the sheet changes. If the file is going to someone with Excel 2019 or older, VLOOKUP with <code>FALSE</code> is the safe choice.</p>
+<p>VLOOKUP is still worth knowing, because we'll meet it in other people's files for years to come.</p>
+
+<h2>Your turn</h2>
+<p>Type <strong>P04</strong> in E2. Can you write an XLOOKUP that returns its price, and shows "No such ID" if the ID doesn't exist?</p>
+<details><summary>Show the answer</summary><div class="fp-code"><pre><code>=XLOOKUP(E2, A2:A5, C2:C5, &quot;No such ID&quot;)</code></pre></div><p>It returns 60. We search the ID column this time, and return the Price column.</p></details>
+
+<h2>Keep learning</h2>
+<ul><li>Watch: <a href="https://youtu.be/O8Rg0SjnoHA">XLOOKUP explained in 60 seconds (Short)</a></li>
+<li>Microsoft Support: <a href="https://support.microsoft.com/en-us/excel/functions/xlookup-function">XLOOKUP function</a>, <a href="https://support.microsoft.com/en-us/excel/functions/vlookup-function">VLOOKUP function</a> and <a href="https://support.microsoft.com/en-us/excel/functions/ifna-function">IFNA function</a></li></ul>
+<p class="fp-note">Checked against Microsoft Support in January 2027.</p>
